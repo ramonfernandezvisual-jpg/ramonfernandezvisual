@@ -1,10 +1,9 @@
 import { motion } from "motion/react";
 import { BrushTrail } from "./Extras";
-import { useLang, useT } from "@/lib/i18n";
+import { useT } from "@/lib/i18n";
 
 export function Contact() {
   const t = useT();
-  const lang = useLang();
   return (
     <section
       id="contacto"
@@ -51,21 +50,6 @@ export function Contact() {
               "Tell me what you need and I will prepare a tailored proposal.",
             )}
           </p>
-
-          {lang === "es" && (
-            <div className="mt-10 md:mt-12">
-              <button
-                type="button"
-                onClick={() => window.location.assign("/presupuesto/")}
-                className="group inline-flex h-16 w-full items-center justify-center gap-4 border border-[#f5f5f5] px-8 font-sans text-sm font-bold uppercase tracking-[0.14em] text-[#f5f5f5] transition-colors hover:border-[#ecd012] hover:bg-[#ecd012] hover:text-[#080808] md:w-auto md:text-base"
-              >
-                <span>Cuéntame tu proyecto</span>
-                <span className="inline-block text-[#ecd012] transition-transform duration-300 group-hover:translate-x-1 group-hover:text-[#080808]">
-                  →
-                </span>
-              </button>
-            </div>
-          )}
 
           <div className="mt-14 grid grid-cols-12 gap-6 md:mt-20">
             <div className="col-span-12 space-y-1 md:col-span-6">
