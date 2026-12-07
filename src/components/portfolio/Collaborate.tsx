@@ -4,7 +4,7 @@ import { useT } from "@/lib/i18n";
 const blocksEs = [
   {
     title: "Agencias y productoras",
-    text: "Me incorporo a vuestros proyectos como parte del equipo, en producción o en edición. También en marca blanca si lo necesitáis, bajo vuestro nombre y sin contacto directo con vuestro cliente.",
+    text: "Me incorporo a vuestros proyectos como parte del equipo, en producción. También en marca blanca si lo necesitáis, bajo vuestro nombre y sin contacto directo con vuestro cliente.",
   },
   {
     title: "Colaboración estable",
@@ -19,7 +19,7 @@ const blocksEs = [
 const blocksEn = [
   {
     title: "Agencies and production companies",
-    text: "I join your projects as part of the team, in production or in editing. Also white label if you need it, under your name and without direct contact with your client.",
+    text: "I join your projects as part of the team, in production. Also white label if you need it, under your name and without direct contact with your client.",
   },
   {
     title: "Ongoing collaboration",
