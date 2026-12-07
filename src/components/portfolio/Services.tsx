@@ -11,8 +11,8 @@ const servicesEs = [
     text: "Anuncios breves, o varias piezas enlazadas, que cuentan la historia de tu marca.",
   },
   {
-    title: "Contenido para redes",
-    text: "Piezas nuevas cada mes, con versiones más breves de tus proyectos adaptadas a cada plataforma.",
+    title: "Contenido mensual para redes",
+    text: "Un plan mensual de piezas para tus redes, para que tu marca publique con constancia. Nos encargamos del concepto, la producción y la edición.",
   },
   { title: "Personajes", text: "Personajes que dan una cara reconocible a tu marca." },
   {
@@ -39,8 +39,8 @@ const servicesEn = [
     text: "Short ads, or several linked pieces, that tell your brand's story.",
   },
   {
-    title: "Content for social media",
-    text: "New pieces every month, with shorter versions of your projects adapted to each platform.",
+    title: "Monthly content for social media",
+    text: "A monthly plan of pieces for your social media, so your brand can post consistently. We take care of the concept, production and editing.",
   },
   { title: "Characters", text: "Characters that give your brand a recognizable face." },
   {
