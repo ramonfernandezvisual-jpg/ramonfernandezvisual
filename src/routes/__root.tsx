@@ -95,7 +95,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Ramón Fernández — Dirección visual y producción audiovisual con IA" },
-      { name: "twitter:description", content: "Dirección visual, producción audiovisual con IA y edición para agencias, productoras, estudios creativos y pequeñas y medianas empresas." },
+      { name: "twitter:description", content: "Dirección visual, producción audiovisual con IA y edición para agencias, productoras, estudios creativos y pymes." },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

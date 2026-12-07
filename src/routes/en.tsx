@@ -5,7 +5,7 @@ import { PortfolioPage } from "@/components/portfolio/Page";
 const shareCoverUrl = "https://ramonfernandezvisual.com/share-cover.jpg";
 const TITLE = "Ramón Fernández — Visual direction and AI audiovisual production";
 const DESCRIPTION =
-  "Visual direction, AI audiovisual production and editing for agencies, production companies, creative studios and small and medium-sized businesses.";
+  "Visual direction, AI audiovisual production and editing for agencies, production companies, creative studios and SMEs.";
 
 export const Route = createFileRoute("/en")({
   head: () => ({
