@@ -59,8 +59,8 @@ export function About() {
             style={{ color: "#f5f5f5" }}
           >
             {t(
-              "Soy Ramón Fernández. Creo cortometrajes, campañas y personajes para agencias, productoras y marcas, y cuido cada pieza desde la primera idea hasta el último detalle del montaje.",
-              "I am Ramón Fernández. I create short films, campaigns and characters for agencies, production companies and brands, and I take care of every piece from the first idea to the last detail of the edit.",
+              "Soy Ramón Fernández. Creo cortometrajes, campañas y personajes para agencias, productoras, marcas y pequeñas y medianas empresas, y cuido cada pieza desde la primera idea hasta el último detalle del montaje.",
+              "I am Ramón Fernández. I create short films, campaigns and characters for agencies, production companies, brands and small and medium-sized businesses, and I take care of every piece from the first idea to the last detail of the edit.",
             )}
             <br /><br />
             {t(

@@ -11,13 +11,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Dirección visual, producción audiovisual con IA y edición para agencias, productoras y estudios creativos.",
+          "Dirección visual, producción audiovisual con IA y edición para agencias, productoras, estudios creativos y pequeñas y medianas empresas.",
       },
       { property: "og:title", content: "Ramón Fernández — Dirección visual y producción audiovisual con IA" },
       {
         property: "og:description",
         content:
-          "Dirección visual, producción audiovisual con IA y edición para agencias, productoras y estudios creativos.",
+          "Dirección visual, producción audiovisual con IA y edición para agencias, productoras, estudios creativos y pequeñas y medianas empresas.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://ramonfernandezvisual.com/" },

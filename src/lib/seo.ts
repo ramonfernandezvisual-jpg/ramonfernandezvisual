@@ -11,8 +11,8 @@ export function personLd(lang: "es" | "en") {
         url,
         jobTitle: es ? "Dirección visual y producción audiovisual" : "Visual direction and audiovisual production",
         description: es
-          ? "Dirección visual, producción audiovisual y edición para agencias, productoras y marcas."
-          : "Visual direction, audiovisual production and editing for agencies, production companies and brands.",
+          ? "Dirección visual, producción audiovisual y edición para agencias, productoras, marcas y pequeñas y medianas empresas."
+          : "Visual direction, audiovisual production and editing for agencies, production companies, brands and small and medium-sized businesses.",
         knowsAbout: es
           ? ["Cortometrajes", "Spots", "Personajes", "Edición", "Arquitectura e interiorismo"]
           : ["Short films", "Spots", "Characters", "Editing", "Architecture and interior design"],
