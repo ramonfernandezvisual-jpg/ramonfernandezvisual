@@ -25,8 +25,8 @@ export function Footer() {
             </p>
              <p className="mt-6 max-w-xs font-sans text-[16px] leading-[1.55] md:text-sm md:leading-relaxed" style={{ color: "#8a8a8a" }}>
               {t(
-                "Cortometrajes, spots, personajes, arquitectura y contenido mensual de acabado cinematográfico para redes, pensado para agencias, productoras, marcas y pymes. Disponible en remoto.",
-                "Short films, spots, characters, architecture and monthly cinematic-quality content for social media, made for agencies, production companies, brands and SMEs. Available remotely.",
+                "Cortometrajes, spots, personajes, arquitectura y contenido mensual para redes de alto nivel, pensado para agencias, productoras, marcas y pymes. Disponible en remoto.",
+                "Short films, spots, characters, architecture and high-end monthly content for social media, made for agencies, production companies, brands and SMEs. Available remotely.",
               )}
             </p>
           </div>
